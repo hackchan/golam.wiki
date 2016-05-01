@@ -2,7 +2,7 @@ Welcome to the golam wiki!
 
 #getting started
 
-here's how to get started. For alternatives methods go  [[here#alternative-methods]].
+here's how to get started. For alternatives methods go  [[Installation|here#alternative-methods]].
 
 #Alternative methods
 
