@@ -8,3 +8,4 @@ here's how to get started. For alternatives methods go [[here | Installation#alt
 
 1. Install using [git clone] (hhtps://)
 1. use <https://www.>
+**use your imagination**
