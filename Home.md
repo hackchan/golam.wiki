@@ -6,6 +6,6 @@ here's how to get started. For alternatives methods go [[here | Installation#alt
 
 #alternatives Methods
 
-1. Install using [git clone] (hhtps://)
-1. use <https://www.>
+1. Install using [git clone] (https://www.golamproyect.com)
+1. use <https://www.golamproyect>
 **use your imagination**
