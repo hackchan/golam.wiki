@@ -4,7 +4,7 @@ Welcome to the golam wiki!
 
 here's how to get started. For alternatives methods go [[here|Installation#alternative-methods]].
 
-#alternatives Methods
+#Alternative methods
 
 
 here is a list of alternatives installation methods.
